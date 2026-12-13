@@ -1,6 +1,6 @@
 package info.gianlucacosta.lambdaprism.classification.basic
 
-import info.gianlucacosta.helios.mathutils.Maths
+import info.gianlucacosta.helios.maths.Maths
 
 object Entropy {
   /**
